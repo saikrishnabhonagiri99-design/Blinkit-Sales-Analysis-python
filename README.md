@@ -11,3 +11,6 @@ An end-to-end exploratory data analysis (EDA) project on Blinkit grocery sales d
 - Low Fat Dominance: Low Fat products generate 64.6% of total revenue compared to Regular products (35.4%).
 - Top Categories: Fruits & Vegetables and Snack Foods are the highest revenue-generating item types.
 - Store Performance: Tier 3 Medium-sized outlets contribute the highest overall sales, while outlets established in 1998 recorded peak sales.
+
+## Power BI Dashboard Preview
+![Blinkit Power BI Dashboard](blinkit.png)
